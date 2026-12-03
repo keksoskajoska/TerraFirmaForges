@@ -30,6 +30,13 @@ Target: 56
 1 x shrink
 2 x punch
 
+Copper Sprinkler
+Target: 50
+punch hit hit 54 57 60 63 66 69 72 75
+4 x shrink
+2 x punch
+2 x hard hit
+
 Brass Ring
 Target: 92
 6 x shrink
